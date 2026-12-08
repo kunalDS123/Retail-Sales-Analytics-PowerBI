@@ -154,6 +154,7 @@ The following limitations should be considered:
 
     Retail-Sales-Analytics-PowerBI/
     |
+    |-- 01_Raw_Data/
     |-- 02_PowerBI/
     |-- 03_Documentation/
     |-- 04_Dashboard_Screenshots/
