@@ -26,27 +26,33 @@ Source: [UCI Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/onli
   Duplicate rows removed       5,268
   Countries                       38
 
-## Data preparation and modelling
+**## Data preparation and modelling**
 
 I cleaned missing descriptions, retained transactions with missing customer IDs, removed exact duplicate rows and classified transactions into sales, cancellations, adjustments and non-positive-price transactions.
 
 The model uses FactSales and four dimension tables: DimDate, DimProduct, DimCountry and DimCustomer. A separate measures table contains 29 DAX measures organised into six display folders.
 
-## Dashboard pages
+**## Dashboard pages**
 
 ### 1. Executive Overview
 
 Revenue, orders, purchasing customers, average order value, monthly sales trends and cancellation analysis.
 
+![Executive Overview](04_Dashboard_Screenshots/01_Executive_Overview.png)
+
 ### 2. Product & Geographic Analysis
 
 Top products by net sales and net units sold, international markets and UK versus international sales contribution.
+
+![Product and Geographic Analysis](04_Dashboard_Screenshots/02_Product_Geographic.png)
 
 ### 3. Customer & Cancellation Analysis
 
 Customer activity, top customers, customer identification status and monthly cancellation amounts.
 
-Dashboard images are intended to be stored in [04_Dashboard_Screenshots](04_Dashboard_Screenshots/).
+![Customer and Cancellation Analysis](04_Dashboard_Screenshots/03_Customer_Cancellation.png)
+
+[View all dashboard screenshots](04_Dashboard_Screenshots/)
 
 ## Key results
 
